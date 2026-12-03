@@ -3,6 +3,15 @@
 **Sumativa N°3 · Fullstack Arcade Edition**
 **Proyecto asignado:** Nómada Austral (`spring-nomada-austral`, backend en el puerto **8081**)
 
+## Integrantes
+
+| Rol | Nombre | Usuario GitHub | Casos de uso |
+|---|---|---|---|
+| P1 · Arquitecto y API | Maximiliano Morales | maxi0902 | Rutas, menú, servicios |
+| P2 · Mantenedores | Rodrigo Valdivia | GoldenDeer4Ya | CU-01 Destinos, CU-02 Pasajeros |
+| P3 · Lógica y relaciones | Constanza Sarmiento | wichyt | CU-03 Paquetes, CU-04 Reservas |
+| P4 · QA e integración | Camila Cornejo | Rachelc-crypto | Tests con Vitest |
+
 ## Tecnologías
 
 React 19 + Vite · React Router DOM · Axios · React-Bootstrap · Vitest + Testing Library

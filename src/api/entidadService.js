@@ -45,9 +45,3 @@ export const reservaService = {
     return data;
   },
 };
-
-// ── SOLO PARA EL EJEMPLO DEL PROFE ───────────────────────────
-// Lo usa CrudEntidadPage.jsx (página de ejemplo para copiar).
-// Al final del proyecto se borran: esta línea, CrudEntidadPage.jsx
-// y tests/CrudEntidadPage.test.jsx (ver GUIA-EQUIPO.md, paso 6).
-export const sucursalService = crearServicioCrud('sucursales');
